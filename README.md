@@ -1,6 +1,6 @@
 # Xscriptor Environments
 
-Environment packs for AI coding assistants: agents, skills, commands, and docs for desktop environments, interactive 3D web and marketing operations.
+Environment packs for AI coding assistants: agents, skills, commands, and docs for desktop environments, Rust kernel engineering, interactive 3D web and marketing operations.
 
 Each environment is a self-contained folder with its own `README.md` index.
 
@@ -15,6 +15,7 @@ Each environment is a self-contained folder with its own `README.md` index.
 | [three-atlas](three-atlas/) | Three.js / interactive 3D web (r187): 23 deep-reference docs, 8 skills, 6 agents, 4 cheatsheets, 3 checklists, 4 resource catalogs, 2 runnable Vite templates (vanilla and React Three Fiber), plus GLSL/TSL shader, loader, interaction, and performance patterns. |
 | [termux](termux/) | Termux on Android (app 0.118.3, proot-distro 5.11.0, December 2026): 14 deep-reference skills, 10 specialized agents, 5 commands, and a state-of-the-world + recipes + sources dossier. Covers packages and TUR, storage and SAF, runit services, Termux:API, Termux:X11 desktops, GPU acceleration, proot-distro v5 and image builds, networking, development toolchains, automation, troubleshooting, and security. |
 | [marketing](marketing/) | Marketing operations (December 2026): 8 specialized agents, 7 deep-reference skills, 8 commands, 7 working templates and quick-reference docs for metrics reading, product information, market research, ads management, infoproduct creation and landing pages. |
+| [kernels](kernels/) | Rust kernels for Linux ABI + desktop (December 2026): Kavrion/X Linux project layer (6 agents, `kavrion-kernel` skill) and prior-art research on Ferrix, Ferrite, Rux, Zinnia, Asterinas, Scarlet, justOS and others (`rust-kernel-prior-art` skill + scout agent), with per-kernel folders, source-structure maps, design-pattern catalog, cross-kernel matrix, Wayland requirements, license notes and refresh scripts. |
 
 ## Adding an environment
 
